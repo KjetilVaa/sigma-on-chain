@@ -1,0 +1,4 @@
+- Make protocol support collateral assets of any decimal (or min 6 decimals to max 18 decimals)
+- We need to make market creation permissioned to begin with. But should add like a flag we can turn on/off for this.
+- Figure out a reliable market creation mechanism that is capable of creating rolling markets etc without collision
+  - I think we'll need a dedicated market creator role for a wallet, which then can be triggered via some kind of cron off-chain

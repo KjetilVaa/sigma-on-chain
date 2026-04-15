@@ -1,0 +1,23 @@
+{
+  "chainId": 84532,
+  "deployedAt": "1769553204",
+  "contracts": {
+    "mockUSDC": "0x98bAC9df39bc650d646d001bD8D526d29256f8fd",
+    "treasury": "0x7bd00D288152622b6Cc2075c732246249DC65cB6",
+    "marketDeployer": "0x95E493839d8E158d52B1F0040BB28f06777e8680",
+    "marketFactory": "0x6a311d7e930fd070669cdFa365c912d18a45682f",
+    "multiModelOracle": "0x8F4F1ecAFd542948eD15d0d49F8A9345dF192732"
+  },
+  "config": {
+    "deployer": "0x08684d223809fe810de0CCe2d232946a2bdB16C8",
+    "marketCreator": "0x08684d223809fe810de0CCe2d232946a2bdB16C8",
+    "multisig": "0x08684d223809fe810de0CCe2d232946a2bdB16C8",
+    "defaultFeeBps": 30,
+    "lpShareBps": 8000
+  },
+  "oracleNodes": {
+    "node1": "0x08684d223809fe810de0CCe2d232946a2bdB16C8",
+    "node2": "0x08684d223809fe810de0CCe2d232946a2bdB16C8",
+    "node3": "0x08684d223809fe810de0CCe2d232946a2bdB16C8"
+  }
+}
